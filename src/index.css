@@ -1,0 +1,7 @@
+/* Minimal global reset — the app's visual system lives in src/app.css */
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
